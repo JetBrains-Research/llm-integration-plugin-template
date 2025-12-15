@@ -1,3 +1,7 @@
+# Status: Archived 
+
+No longer maintained
+
 # LLM Integration Plugin Template
 
 <!-- Plugin description -->
